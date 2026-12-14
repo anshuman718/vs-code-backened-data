@@ -129,7 +129,7 @@ git checkout 5.html
 git status
 git add --all
 git status
- git status
+git status
 open 
 git open
 notes
