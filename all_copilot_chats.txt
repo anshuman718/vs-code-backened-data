@@ -1,0 +1,36 @@
+﻿====================================
+FILE: C:\Users\DELL\AppData\Roaming\Code\User\workspaceStorage\00bc159cfa80226db068b1dd741cc311\chatSessions\23fada3b-e584-4593-8818-51c41f0830e1.jsonl
+====================================
+====================================
+FILE: C:\Users\DELL\AppData\Roaming\Code\User\workspaceStorage\04ee104920648eeb51d8ce033a03ea2c\chatEditingSessions\71a469c2-7665-4def-a5d5-f2a0f54794d5\state.json
+====================================
+====================================
+FILE: C:\Users\DELL\AppData\Roaming\Code\User\workspaceStorage\09d01bf11374242fd0f2674e8125fffe\chatSessions\40c42717-1429-40ce-96e2-e7f8fed420db.json
+====================================
+====================================
+FILE: C:\Users\DELL\AppData\Roaming\Code\User\workspaceStorage\2345c911625507cb473098886e7df84a\chatEditingSessions\2c651189-1500-4560-8690-b599792a9699\state.json
+====================================
+====================================
+FILE: C:\Users\DELL\AppData\Roaming\Code\User\workspaceStorage\2345c911625507cb473098886e7df84a\chatEditingSessions\39e051cb-4b7f-4970-b3e1-3bdb944ed67b\state.json
+====================================
+====================================
+FILE: C:\Users\DELL\AppData\Roaming\Code\User\workspaceStorage\2345c911625507cb473098886e7df84a\chatEditingSessions\eb91c521-90fd-41ef-9e72-38ec8d9a4ee1\state.json
+====================================
+====================================
+FILE: C:\Users\DELL\AppData\Roaming\Code\User\workspaceStorage\2345c911625507cb473098886e7df84a\chatSessions\0fcb2d06-083f-49b6-ac8e-e8855408705d.json
+====================================
+====================================
+FILE: C:\Users\DELL\AppData\Roaming\Code\User\workspaceStorage\2345c911625507cb473098886e7df84a\chatSessions\c07bd2e1-cad3-4b6b-9ae5-318410420f46.jsonl
+====================================
+====================================
+FILE: C:\Users\DELL\AppData\Roaming\Code\User\workspaceStorage\c1e45d58ce605dce5bb9cc579bf2252d\chatEditingSessions\791c7fc9-56f4-4466-8f57-4b6a9a784b62\state.json
+====================================
+====================================
+FILE: C:\Users\DELL\AppData\Roaming\Code\User\workspaceStorage\c1e45d58ce605dce5bb9cc579bf2252d\chatSessions\0688bb2d-7080-4c14-984b-4898fdf5c887.json
+====================================
+====================================
+FILE: C:\Users\DELL\AppData\Roaming\Code\User\workspaceStorage\c1e45d58ce605dce5bb9cc579bf2252d\chatSessions\650451f5-343c-4740-8498-6460546413ff.json
+====================================
+====================================
+FILE: C:\Users\DELL\AppData\Roaming\Code\User\workspaceStorage\c1e45d58ce605dce5bb9cc579bf2252d\chatSessions\ad096f59-aa42-487b-a3c1-d5326ea2b6a8.json
+====================================
